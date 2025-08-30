@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryabhatta Coaching Institute</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #682828;
+      color: #fff;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: #351313;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 24px;
+      color: #f4b400;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f4b400;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 10% 50px;
+    }
+
+    #home {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    #home img {
+      width: 600px;
+    }
+
+    #home .text {
+      max-width: 500px;
+    }
+
+    #home h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 5px;
+      margin-right: 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background: #f4b400;
+      color: #000;
+    }
+
+    .btn-primary:hover {
+      background: #e09e00;
+    }
+
+    .btn-secondary {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+
+    .btn-secondary:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    #menu, #about, #testimonials, #gallery, #contact {
+      background: #4a2424;
+      margin-top: 20px;
+      border-radius: 10px;
+      padding: 40px;
+    }
+
+    #menu h2, #about h2, #testimonials h2, #gallery h2, #contact h2 {
+      margin-bottom: 20px;
+      color: #f4b400;
+    }
+
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .menu-item {
+      background: #2a1313;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .menu-item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .menu-item h3 {
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #2a1313;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    /* 🔹 RIGHT FIXED IMAGE */
+    .right-image {
+      position: fixed;
+      right: 0;
+      top: 100px;
+      width: 220px;
+      height: auto;
+      z-index: 900;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    /* 🔹 About Us Animation */
+    #about p span {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📖 AC.INSTITUTE</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Right Side Image -->
+  <img src="side-banner.jpg" alt="Institute Banner" class="right-image">
+
+  <!-- Home Section -->
+  <section id="home">
+    <div class="text">
+      <h2>Best INSTITUTE</h2>
+      <p>Make your Carrier with our special Teachers!<br>
+      Welcome to our institute, where every Teacher help you with their best.</p>
+      <a href="#menu" class="btn btn-primary">Book Now</a>
+      <a href="#contact" class="btn btn-secondary">Contact Us</a>
+    </div>
+    <img src="10.png" alt="Institute">
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      <span style="animation-delay:0.2s">🏫 About Us – Aryabhatta Coaching Institute</span><br><br>
+      <span style="animation-delay:0.4s">📘 Specialized coaching for Class 11, Class 12, and B.Sc.</span><br><br>
+      <span style="animation-delay:0.6s">👩‍🏫 Experienced faculty with proven expertise</span><br><br>
+      <span style="animation-delay:0.8s">📝 Concept clarity with exam-oriented preparation</span><br><br>
+      <span style="animation-delay:1s">📈 Regular tests, assignments, and feedback</span><br><br>
+      <span style="animation-delay:1.2s">🎯 Focused batches for personal attention</span><br><br>
+      <span style="animation-delay:1.4s">🌟 Building strong foundations for a brighter future</span>
+    </p>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu">
+    <h2>Our Courses</h2>
+    <div class="menu-items">
+      <div class="menu-item">
+        <img src="chemi.jpg" alt="Chemistry">
+        <h3>CHEMISTRY FOR 11TH</h3>
+        <p style="background-color: green;">₹499</p><br>
+        <img src="11ch.png" alt="Chemistry 12">
+        <h3>CHEMISTRY FOR 12TH</h3>
+        <p style="background-color: green;">₹499</p>
+      </div>
+      <div class="menu-item">
+        <img src="11c.png" alt="Physics">
+        <h3>PHYSICS FOR 11TH</h3>
+        <p style="background-color: green;">₹499</p><br>
+        <img src="phyi.jpg" alt="Physics 12">
+        <h3>PHYSICS FOR 12TH</h3>
+        <p style="background-color: green">₹499</p>
+      </div>
+      <div class="menu-item">
+        <img src="11mt.png" alt="Maths">
+        <h3>MATHS FOR CLASS 11TH</h3>
+        <p style="background-color: green;">₹499 </p><br>
+        <img src="12mt.png" alt="Maths 12">
+        <h3>MATHS FOR CLASS 12</h3>
+        <p style="background-color: green;">₹499 </p>
+      </div>
+      <div class="menu-item">
+        <img src="eng11.png" alt="English">
+        <h3>ENGLISH FOR 11TH</h3>
+        <p style="background-color: green;">₹499</p><br>
+        <img src="12EG.jpg" alt="English 12">
+        <h3>ENGLISH FOR 12TH</h3>
+        <p style="background-color: green">₹499</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <p>"Best Institute with experienced teachers!" – Rahul</p>
+    <p>"Amazing teaching methods and great guidance." – Priya</p>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <img src="https://i.ibb.co/7p1K5Hb/gallery1.jpg" width="200">
+    <img src="https://i.ibb.co/0F6VrPh/gallery2.jpg" width="200">
+    <img src="https://i.ibb.co/9qjSxMw/gallery3.jpg" width="200">
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: coaching@aryabhatta.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p><a href="https://wa.me/+917909023658" style="color:#f4b400;">Chat on WhatsApp</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ARYABHATTA COACHING INSTITUTE | All Rights Reserved | CREATED BY - LOKNATH MANDAL</p>
+  </footer>
+</body>
+</html>
